@@ -5,7 +5,7 @@ const Home = () => {
   return (
     <section className="container">
       <HomeContainer>
-        <h1 className="a-header">Fake Artist!</h1>
+        <h1 className="a-header">Fake Artist ho hai!</h1>
       </HomeContainer>
     </section>
   );
